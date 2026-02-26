@@ -1,37 +1,53 @@
+# Portfolio Next.js - Sihem Bouchnak
 
-# TypeScript Fundamentals Checkpoint
+Mon portfolio personnel créé avec Next.js pour le checkpoint GOMYCODE.
 
-Contenu:
+## Fonctionnalités
 
-- `src/ts-fundamentals/vehicle.ts` : Interface `Vehicle` et classe `Car` implémentant l'interface.
-  - Interface `Vehicle` avec propriétés : `make` (string), `model` (string), `year` (number)
-  - Méthode `start()` qui log "Car engine started"
-  - Classe `Car` implémentant l'interface avec constructeur et instances
-- `src/pages/TypeScriptFundamentals.tsx` : Page React affichant les infos du véhicule et un bouton pour tester la méthode `start()`
+- **Page d'accueil** - Présentation avec photo de profil
+- **À propos** - Informations personnelles et compétences
+- **Projets** - Liste des projets réalisés
+- **Contact** - Coordonnées et réseaux sociaux
 
-Étapes pour vérifier localement:
+## Technologies utilisées
 
-1. Installer les dépendances:
+- Next.js 14
+- TypeScript
+- CSS (style personnalisé)
 
-```bash
+## Comment exécuter le projet
+
+```
+bash
+# Installer les dépendances
 npm install
-```
 
-2. Lancer le serveur de développement (Vite):
-
-```bash
+# Lancer le serveur de développement
 npm run dev
+
+# Builder pour production
+npm run build
 ```
 
-3. Lancer la vérification TypeScript (sans build):
+## Structure du projet
 
-```bash
-npm run type-check
+```
+src/
+├── app/
+│   ├── layout.tsx      # Layout principal
+│   ├── page.tsx        # Page d'accueil
+│   ├── globals.css     # Styles globaux
+│   ├── about/          # Page À propos
+│   ├── projects/       # Page Projets
+│   └── contact/       # Page Contact
+└── public/
+    └── profile.jpg     # Photo de profil
 ```
 
-Notes:
+## Auteur
 
-- L'application compile et exécute sans erreur TypeScript.
-- Cliquer sur le bouton "Start Engine" exécute la méthode et affiche le message dans la console du navigateur.
-- Les types sont strictement vérifiés : `make`, `model`, `year` et `start()` sont tous typés correctement.
+**Sihem Bouchnak** - Étudiante GOMYCODE
 
+## Déployé sur
+
+Vercel (ou autre plateforme d'hébergement)
